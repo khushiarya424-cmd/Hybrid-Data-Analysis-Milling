@@ -1,0 +1,12 @@
+*.asv
+*.autosave
+*.slxc
+*.mex*
+*.p
+*.log
+
+.parpool/
+
+temp/
+
+*.zip
